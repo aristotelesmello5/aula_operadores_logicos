@@ -13,7 +13,7 @@ else:
     print (f' letra {encontrar} não está contido palavra {palavra }')
     
 '''
-
+'''
 #Questões!
 #01
 
@@ -62,3 +62,33 @@ else:
 
 #08
 print("Y")
+'''
+
+
+#intermolação
+
+#01
+
+nomei = input("Qual o seu nome? ")
+
+print(f"Bem vindo ao Python {nomei}!")
+
+#02
+
+n1 = input("Qual o primeiro número? ")
+n2 = input("Qual o segundo número? ")
+n1_int = int(n1)
+n2_int = int(n2)
+
+print(f'A soma dos números é igual a: {n1_int + n2_int}')
+
+#03
+
+idade = input("Qual a sua idade? ")
+idade_int = int(idade)
+
+print(f'Você tem {idade_int} anos')
+
+#04
+
+altura = input("Qual a sua altura? ")
