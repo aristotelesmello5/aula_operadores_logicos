@@ -66,29 +66,48 @@ print("Y")
 
 
 #intermolação
-
+#Variáveis
+nome = input("Qual o seu nome? ")
+n1 = int(input("Qual o primeiro número? "))
+n2 = int(input("Qual o segundo número? "))
+idade = (int(input("Qual a sua idade? ")))
+altura = int(input("Qual a sua altura? "))
+produto = input("O que você está vendendo? ")
+valor = int(input(("Qual o valor? ")))
+aluno = "Zé"
+nota = int(7)
 #01
 
-nomei = input("Qual o seu nome? ")
-
-print(f"Bem vindo ao Python {nomei}!")
+print(f"Bem vindo ao Python {nome}!")
 
 #02
 
-n1 = input("Qual o primeiro número? ")
-n2 = input("Qual o segundo número? ")
-n1_int = int(n1)
-n2_int = int(n2)
-
-print(f'A soma dos números é igual a: {n1_int + n2_int}')
+print(f'A soma dos números é igual a: {n1 + n2}')
 
 #03
 
-idade = input("Qual a sua idade? ")
-idade_int = int(idade)
-
-print(f'Você tem {idade_int} anos')
+print(f'Você tem {idade} anos')
 
 #04
 
-altura = input("Qual a sua altura? ")
+print(f"Seu {produto} custa apenas {valor} ?")
+
+#05
+
+print(f"Meu nome é {nome} e tenho {altura} de altura")
+
+#06
+
+print("Meu nome é {} e tenho {} anos".format(nome,idade))
+
+#07
+
+
+
+#08
+
+print("O aluno {} tirou nota {} na prova".format(aluno,nota))
+
+#09
+
+print("O aluno {} ")
